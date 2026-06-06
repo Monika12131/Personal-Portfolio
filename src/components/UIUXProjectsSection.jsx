@@ -47,7 +47,8 @@ export default function UIUXProjectsSection() {
       </FadeIn>
 
       {/* Cards Container */}
-      <div className="max-w-6xl mx-auto space-y-8 sm:space-y-8 h-xl">
+      <div className="max-w-6xl mx-auto space-y-8 sm:space-y-8 h-xl
+      ">
         {uiuxProjects.map((project, index) => (
           <motion.div
             key={project.number}
