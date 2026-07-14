@@ -1,4 +1,5 @@
 import React from 'react';
+import { FaExternalLinkAlt } from "react-icons/fa";
 
 export default function LiveProjectButton({liveLink}) {
   return (
@@ -7,19 +8,19 @@ export default function LiveProjectButton({liveLink}) {
       target="_blank"
       rel="noopener noreferrer"
       className=" 
-        rounded-2xl
+        rounded-xl
         px-4
-        py-5
-        sm:px-2
+        py-2
+        sm:px-3
         
-        sm:py-5
+        sm:py-2
         font-medium
         uppercase
         tracking-widest
         text-md
         
         border-2
-        border-[#D7E2EA]
+        border-[#d5d5d6]
         text-[#D7E2EA]
         transition-all
         duration-200
@@ -28,11 +29,12 @@ export default function LiveProjectButton({liveLink}) {
         items-center
         justify-center
         cursor-pointer
-        lg:px-8 lg:py-3
+        lg:px-5 lg:py-3
+       
         
       "
     >
-      Live Project
+    <FaExternalLinkAlt />
     </a>
   );
 }

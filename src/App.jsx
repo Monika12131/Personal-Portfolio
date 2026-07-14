@@ -8,6 +8,7 @@ import ProjectsSection from './components/ProjectsSection';
 import UIUXProjectsSection from './components/UIUXProjectsSection';
 import SkillsSection from './components/SkillsSection';
 import ContactSection from './components/ContactSection';
+import ProjectSectionnew from './components/Projectsectionnew';
 
 export default function App() {
   return (
@@ -21,10 +22,12 @@ export default function App() {
       
       <AboutSection />
       <ExperienceSection />
-      {/* <ServicesSection /> */}
+      
       <SkillsSection />
-      <ProjectsSection />
-      <UIUXProjectsSection />
+       
+      
+      <ProjectSectionnew/>
+      <UIUXProjectsSection /> 
       <ContactSection />
     </main>
   );

@@ -84,12 +84,12 @@ export default function ContactSection() {
           <span className="text-[#6B7280] uppercase tracking-[0.35em] text-[0.7rem]"></span>
           <div className="flex flex-col items-center gap-4">
             <SocialLink
-              href="https://www.linkedin.com"
+              href="https://www.linkedin.com/in/monika-kumari13/"
               label="LinkedIn"
               Icon={Linkedin}
             />
             <SocialLink href="https://www.behance.net/monikakumari54" label="Behance" Icon={Briefcase} />
-            <SocialLink href="https://github.com" label="GitHub" Icon={Github} />
+            <SocialLink href="https://github.com/Monika12131" label="GitHub" Icon={Github} />
           </div>
         </div>
 

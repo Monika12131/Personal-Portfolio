@@ -1,4 +1,4 @@
-# 3D Creator Portfolio - Monika
+
 
 A beautiful, modern portfolio landing page for 3D creator "Monika" built with React, Tailwind CSS, and Framer Motion.
 
@@ -66,9 +66,7 @@ src/
 │   ├── ServicesSection.jsx
 │   ├── ProjectsSection.jsx
 │   ├── ContactButton.jsx
-│   ├── LiveProjectButton.jsx
-│   ├── FadeIn.jsx
-│   ├── Magnet.jsx
+│   ├── LiveProjectButton.jsx  
 │   └── AnimatedText.jsx
 ├── App.jsx
 ├── main.jsx
