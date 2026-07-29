@@ -40,6 +40,15 @@ export default function ProjectsSection() {
       stack: ['React', 'Javascript','Tailwind'],
       live: 'https://do-trackk.vercel.app/',
     },
+    {
+      name: 'Tool Verse',
+      description:
+        'An AI tool showcase platform built with React.js that allows users to discover, explore, search, and compare the latest AI tools through a modern, responsive, and user-friendly interface.',
+      image:
+        '/aitool.png',
+      stack: ['React', 'Javascript', 'Tailwind css' ],
+      live: 'https://tool-versee.vercel.app/',
+    },
   ];
 
   const totalCards = projects.length;

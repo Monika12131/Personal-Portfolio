@@ -12,6 +12,15 @@ export default function UIUXProjectsSection() {
     });
 
   const uiuxProjects = [
+      {
+      name: 'Living Canvas',
+      description:
+        'An interior design website built with React.js showcasing premium home décor and modern living spaces.',
+      image:
+        '/livingcanvas.png',
+      stack: ['Figma', 'Framer' ,'React.js' ],
+      live: 'https://livingcanvass.lovable.app/',
+    },
     {
       name: 'Grocery Store',
       description:
@@ -21,6 +30,7 @@ export default function UIUXProjectsSection() {
       stack: ['Figma', 'Framer'  ],
       live: 'https://www.behance.net/gallery/250659591/Grocery-Store',
     },
+  
     
   ];
   const totalCards = uiuxProjects.length;

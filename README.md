@@ -1,6 +1,6 @@
 
 
-A beautiful, modern portfolio landing page for 3D creator "Monika" built with React, Tailwind CSS, and Framer Motion.
+A beautiful, modern portfolio landing page for  "Monika" built with React, Tailwind CSS, and Framer Motion.
 
 ## Features
 
